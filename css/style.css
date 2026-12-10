@@ -171,6 +171,12 @@ h1 {
   --on-accent: #381e72;
 }
 
+/* QR Scanner's default (Material baseline) purple, like Shidur's. */
+.qr {
+  --accent: #d0bcff;
+  --on-accent: #381e72;
+}
+
 .app-title {
   display: flex;
   flex-wrap: wrap;

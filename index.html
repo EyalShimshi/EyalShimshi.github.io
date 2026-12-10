@@ -2,8 +2,9 @@
 <!--
   www.shimshii.com: Eyal Shimshi's apps. Dark only. Every text is here in Hebrew and English side by side, as
   <span lang="he"> and <span lang="en">, and the page shows one language (js/site.js picks it, the button switches).
-  Stips+ has its own page at /stips-plus/. Write Latin names inside Hebrew text as <bdi>Stips+</bdi>, or the "+"
-  moves to the wrong side. Each app's card takes the app's own accent color (.stips, .shidur in css/style.css).
+  Stips+ and QR Scanner have their own pages at /stips-plus/ and /qr-scanner/. Write Latin names inside Hebrew text as
+  <bdi>Stips+</bdi>, or the "+" moves to the wrong side. Each app's card takes the app's own accent color (.stips,
+  .shidur, .qr in css/style.css).
 -->
 <html lang="he" dir="rtl" data-title-he="אייל שימשי" data-title-en="Eyal Shimshi">
 <head>
@@ -12,10 +13,10 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0a0a0b">
   <title>אייל שימשי</title>
-  <meta name="description" content="Eyal Shimshi makes free, open-source Android apps: Stips+ and Shidur. אייל שימשי בונה אפליקציות אנדרואיד חינמיות בקוד פתוח.">
+  <meta name="description" content="Eyal Shimshi makes free, open-source Android apps: Stips+, Shidur and QR Scanner. אייל שימשי בונה אפליקציות אנדרואיד חינמיות בקוד פתוח.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Eyal Shimshi">
-  <meta property="og:description" content="Free, open-source Android apps: Stips+ and Shidur.">
+  <meta property="og:description" content="Free, open-source Android apps: Stips+, Shidur and QR Scanner.">
   <meta property="og:url" content="https://www.shimshii.com/">
   <link rel="canonical" href="https://www.shimshii.com/">
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -101,6 +102,31 @@
               <p class="note">
                 <span lang="he">אין קשר לגופי השידור. שמות התחנות והלוגואים שייכים לבעליהם.</span>
                 <span lang="en">Not affiliated with any broadcaster. Station names and logos belong to their owners.</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="app qr">
+            <img src="/qr-scanner/icon.svg" alt="" width="56" height="56">
+            <div>
+              <div class="app-title">
+                <h3><bdi>QR Scanner</bdi></h3>
+                <span class="badge">Android</span>
+              </div>
+              <p>
+                <span lang="he">סורק QR וברקודים מהיר ופרטי: מבין מה נסרק, מתחבר ל־Wi-Fi בהקשה, שומר היסטוריה בטלפון בלבד ויוצר קודים. בלי פרסומות ובלי גישה לאינטרנט.</span>
+                <span lang="en">A fast, private QR and barcode scanner: it understands what it scans, joins Wi-Fi in one tap, keeps its history on your phone only, and creates codes. No ads, and no internet access.</span>
+              </p>
+              <div class="actions">
+                <a class="btn primary" href="/qr-scanner/"><span lang="he">פרטים והורדה</span><span lang="en">Details and download</span></a>
+                <a class="btn" href="https://github.com/EyalShimshi/qr-scanner">
+                  <span lang="he">קוד מקור</span><span lang="en">Source code</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"/></svg>
+                </a>
+              </div>
+              <p class="note">
+                <span lang="he"><bdi>QR Code</bdi> הוא סימן מסחרי רשום של <bdi>DENSO WAVE INCORPORATED</bdi>.</span>
+                <span lang="en">QR Code is a registered trademark of DENSO WAVE INCORPORATED.</span>
               </p>
             </div>
           </article>
