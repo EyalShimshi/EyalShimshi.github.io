@@ -176,6 +176,10 @@ h1 {
   --accent: #d0bcff;
   --on-accent: #381e72;
 }
+.tiles {
+  --accent: #00f0ff;
+  --on-accent: #05040b;
+}
 
 .app-title {
   display: flex;
